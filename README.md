@@ -1,4 +1,4 @@
-<img width="1880" height="2830" alt="flowchart_motorcycles" src="https://github.com/user-attachments/assets/cd1b2395-e87b-4831-bfe1-be17e612d1d2" /># Домашняя работа 18
+# Домашняя работа 18
 
 ## Условие задачи
 
